@@ -1,0 +1,19 @@
+# NeuTrack
+
+Welcome to the NeuTrack wiki! NeuTrack is 
+
+## Development Team
+### NeuTrack 
+ Name                   | Email
+ ---------------------- | --------------------
+  **Vincent Adeyemi** | _vadeyem1@my.westga.edu_
+  **Jordan Barron** | _jbarron8@my.westga.edu_
+  **Lilit Karayan** | _lkaraya1@my.westga.edu_
+
+## Development Tools
+ * Visual Studio IDE, Visual Studio Code
+ * MSSQL Server, Entity Framework
+ * MSTest / nunit {Unit test}
+ * ASP.Net Core
+ * Angular
+ * (Jest, Cypress) UI Testing & e2e
