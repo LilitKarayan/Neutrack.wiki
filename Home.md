@@ -17,3 +17,6 @@ Welcome to the NeuTrack wiki! NeuTrack is
  * ASP.Net Core
  * Angular
  * (Jest, Cypress) UI Testing & e2e
+
+## Vision
+ * Our vision is to empower every person to take control of their ideal weight goals
