@@ -22,7 +22,7 @@ Welcome to the NeuTrack wiki! NeuTrack is
  * Business Case
  * Opportunity - Given an increase in work from home and the fear of going to a public gym, there is an outstanding need for those with weight goals to have technology from which they can manage themselves.
  * Goals/Objectives 
- 1. Provide the average consumer with nutritional prowess
+ ** Provide the average consumer with nutritional prowess
 
 ## Vision
  * Our vision is to empower every person to take control of their ideal weight goals
