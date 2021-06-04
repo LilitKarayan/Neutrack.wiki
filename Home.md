@@ -20,6 +20,11 @@ Welcome to the NeuTrack wiki! NeuTrack is
 
 ## Project Overview
  * Business Case
+ 1) Benefits - An increase of more health conscious individuals
+ 2) Risks - Low barrier of entry so competition with this product will be high
+ 3) Options Considered - Having an API that can track and update the calories of given foods/recipes
+ 4) Timescale - Given initial features, this app should take approximately 3-4 weeks to build
+
  * Opportunity 
  1) Given an increase in work from home and the fear of going to a public gym, there is an outstanding need for those with weight goals to have technology from which they can manage themselves.
  2) As we reach a more health conscious society individuals are looking to have dietary and nutritional information at a moments notice
