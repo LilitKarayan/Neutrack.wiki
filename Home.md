@@ -18,5 +18,10 @@ Welcome to the NeuTrack wiki! NeuTrack is
  * Angular
  * (Jest, Cypress) UI Testing & e2e
 
+## Project Overview
+ * Business Case
+ * Opportunity
+ * Goals/Objectives
+
 ## Vision
  * Our vision is to empower every person to take control of their ideal weight goals
