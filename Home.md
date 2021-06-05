@@ -28,6 +28,7 @@ Welcome to the NeuTrack wiki! NeuTrack is
  * Opportunity 
  1) Given an increase in work from home and the fear of going to a public gym, there is an outstanding need for those with weight goals to have technology from which they can manage themselves.
  2) As we reach a more health conscious society individuals are looking to have dietary and nutritional information at a moments notice
+ 3) Nice platform for nutritionist looking to be connected to clients (as opposed to standard social media) and share recipes
  * Goals/Objectives 
  1) Provide the average consumer with nutritional prowess
  2) Gather a community of likeminded individuals that will push one another to greater heights
