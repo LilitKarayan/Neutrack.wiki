@@ -34,4 +34,4 @@ Welcome to the NeuTrack wiki! NeuTrack is
  2) Gather a community of likeminded individuals that will push one another to greater heights
 
 ## Vision
- * Our vision is to empower every person to take control of their ideal weight goals
+ * Our vision is to empower every person to take control of their ideal weight goals and provide a platform for nutritionists to better manage their clients
