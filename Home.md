@@ -1,6 +1,6 @@
 # NeuTrack
 
-Welcome to the NeuTrack wiki! NeuTrack is 
+Welcome to the NeuTrack wiki!
 
 ## Development Team
 ### NeuTrack 
