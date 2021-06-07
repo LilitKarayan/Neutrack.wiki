@@ -35,3 +35,6 @@ Welcome to the NeuTrack wiki!
 
 ## Vision
  * Our vision is to empower every person to take control of their ideal weight goals and provide a platform for nutritionists to better manage their clients
+
+## ERD Diagram
+ * https://lucid.app/lucidchart/invitations/accept/inv_94a598da-6efa-4cb0-92ee-e8428b175f5a
