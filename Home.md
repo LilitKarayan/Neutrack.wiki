@@ -19,6 +19,10 @@ Welcome to the NeuTrack wiki!
  * (Jest, Cypress) UI Testing & e2e
 
 ## Project Overview
+ *Summary
+ 1) Target Audience - NeuTrack is aimed at adults ages 28-50 who want to consume more health conscious foods while at the same time meeting their weight goal
+ 2) Application Type -
+
  * Business Case
  1) Benefits - An increase of more health conscious individuals
  2) Risks - Low barrier of entry so competition with this product will be high
