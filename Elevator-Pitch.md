@@ -1,1 +1,1 @@
-To view the video of the Elevator Pitch of the NeuTrack which is on youtube, click on the following link:[Elevator Pitch](https://youtu.be/9ngJtlAXfks)
+To view the video of the Elevator Pitch of the NeuTrack which is on youtube, click on the following link: [Elevator Pitch](https://youtu.be/9ngJtlAXfks)
