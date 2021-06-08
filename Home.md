@@ -21,7 +21,7 @@ Welcome to the NeuTrack wiki!
 ## Project Overview
  * Summary
  1) Target Audience - NeuTrack is aimed at adults ages 28-50 who want to consume more health conscious foods while at the same time meeting their weight goal
- 2) Application Type - NeuTrack is intended as a Website app
+ 2) Application Type - NeuTrack is intended as a Lifestyle Website app
 
  * Business Case
  1) Benefits - An increase of more health conscious individuals
