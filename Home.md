@@ -21,8 +21,11 @@ Welcome to the NeuTrack wiki!
 ## Project Overview
  * Summary
  1) Target Audience - NeuTrack is aimed at adults ages 28-50 who want to consume more health conscious foods while at the same time meeting their weight goal
- 2) Application Type - NeuTrack is intended as a Lifestyle Website app
- 3) Purpose & Functionality - 
+ 2) Application Type - NeuTrack is intended as a Lifestyle app intended for use on the web
+ 3) Purpose & Functionality - Some key features we expect NeuTrack to have are the following:
+    - calorie tracking: The user inputs the foods they currently eat and our API will convert those foods to calories 
+    - plan recommender: In conjunction with the calorie tracker, once the calories have been calculated the system will provide a plan the user can use to either gain or lose weight
+    - nutritionist recommender: Taking in information that the nutritionist and patient enter, the system will provide the patient with recommendations on who they should work with to meet their goals. Data such as years of experience and feedback will be taken into account
 
  * Business Case
  1) Benefits - An increase of more health conscious individuals
