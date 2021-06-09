@@ -1,0 +1,1 @@
+To view the pdf of the mockups which is stored on Google Drive, click on the following link: [View the Mockups](https://drive.google.com/drive/u/1/my-drive)
