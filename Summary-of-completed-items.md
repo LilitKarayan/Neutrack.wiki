@@ -1,0 +1,2 @@
+
+To view the pdf of the summary of completed items (Iteration 1) which is stored on Google Drive, click on the following link: [Summary of completed items](https://drive.google.com/file/d/1c0UhxvqSG9c4D0bKuKB6ixxwPqbtPz6a/view?usp=sharing)
