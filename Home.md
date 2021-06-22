@@ -46,3 +46,8 @@ Welcome to the NeuTrack wiki!
 
 ## ERD Diagram
  * https://lucid.app/lucidchart/invitations/accept/inv_94a598da-6efa-4cb0-92ee-e8428b175f5a
+
+## Live site
+ [Neutrack Home](https://neutrack.azurewebsites.net/home)
+## API - Swagger site
+[Neutrack OpenAPI](https://neutrackapi.azurewebsites.net/swagger/index.html)
