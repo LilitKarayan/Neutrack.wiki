@@ -1,1 +1,1 @@
-To view the pdf of the mockups (Iteration 1 and Iteration 2) which is stored on Google Drive, click on the following link: [View the Mockups](https://drive.google.com/file/d/1SvPGOO12F5fuFAXLnzi72ZN0M2T7aMet/view?usp=sharing)
+To view the pdf of the mockups which is stored on Google Drive, click on the following link: [View the Mockups](https://drive.google.com/file/d/1rpmbA2Qgjx_Wyh6L3bmImDwYwlWUdi4q/view?usp=sharing)
