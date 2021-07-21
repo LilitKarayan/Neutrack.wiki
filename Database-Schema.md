@@ -1,3 +1,3 @@
 To view the pdf of the Database Schema (Iteration 1 and Iteration 2) which is stored on Google Drive, click on the following link:  [View the Database Schema](https://drive.google.com/file/d/1N--Nvp4OwJmjsSNB0V_K9HWTCk6WIR9f/view?usp=sharing)
 
-To view the pdf of the Database Schema (Iteration 3) which is stored on Google Drive, click on the following link: [View the Database Schema](https://drive.google.com/file/d/1FGQLtutTU6pzPVAKQd6uayEtoVpsivcG/view?usp=sharing)
+To view the pdf of the Database Schema (Iteration 3) which is stored on Google Drive, click on the following link: [View the Database Schema](https://drive.google.com/file/d/10jKvrRgf5Ol4nhJWsEO6I9Ub6y_9WK8r/view?usp=sharing)
