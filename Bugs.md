@@ -1,0 +1,1 @@
+* Live site of NeuTrack (deployed to the azure site) doesn't let to generate a meal plan, due to the Azure free plan subscription used for the project, the database times out and causes the operation to fail.
