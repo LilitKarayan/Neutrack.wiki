@@ -48,6 +48,6 @@ Welcome to the NeuTrack wiki!
  * https://lucid.app/lucidchart/invitations/accept/inv_94a598da-6efa-4cb0-92ee-e8428b175f5a
 
 ## Live site
- Updated on July 7, 11:21pm [Neutrack Home](https://neutrack.azurewebsites.net/home)
+ Updated on July 21, 10:42pm [Neutrack Home](https://neutrack.azurewebsites.net/home)
 ## API - Swagger site
- Updated on July 7, 11:21pm [Neutrack OpenAPI](https://neutrackapi.azurewebsites.net/swagger/index.html)
+ Updated on July 21, 10:42pm [Neutrack OpenAPI](https://neutrackapi.azurewebsites.net/swagger/index.html)
